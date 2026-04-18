@@ -25,4 +25,4 @@ Deploy Mistral 7B open-source LLM on Kubernetes with Grafana monitoring and a St
 helm install monitoring prometheus-community/kube-prometheus-stack --namespace monitoring --create-namespace
 kubectl port-forward svc/monitoring-grafana 3000:80 -n monitoring
 
-## Sponsored by DrDroid
+
