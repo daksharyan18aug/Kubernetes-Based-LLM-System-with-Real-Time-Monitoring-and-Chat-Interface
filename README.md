@@ -1,6 +1,6 @@
 ﻿# Kubernetes-Based LLM System with Real-Time Monitoring and Chat Interface
 
-Deploy Mistral 7B open-source LLM on Kubernetes with Grafana monitoring and a Streamlit chatbot UI. Sponsored by DrDroid.
+Deploy Mistral 7B open-source LLM on Kubernetes with Grafana monitoring and a Streamlit chatbot UI. 
 
 ## Stack
 - Kubernetes (Docker Desktop)
